@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<patientRecord patientId="P001">
+  <personalInfo>
+    <name>John Doe</name>
+    <age>45</age>
+    <gender>Male</gender>
+  </personalInfo>
+  <diagnosis>
+    <condition>Hypertension</condition>
+    <date>2025-10-01</date>
+  </diagnosis>
+  <medications>
+    <name>Lisinopril</name>
+    <dosage>10mg</dosage>
+    <frequency>Daily</frequency>
+  </medications>
+</patientRecord>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Patient Record Viewer</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+  </head>
+  <body>
+
+  <div class="container">
+    <h1>Patient Record Viewer</h1>
+
+    <div class="form-group">
+      <input type="text" id="patientId" placeholder="Enter Patient ID (e.g., P001)" value="P001" />
+      <button onclick="fetchPatient()">View Record</button>
+    </div>
+
+    <div id="patientInfo"></div>
+  </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
